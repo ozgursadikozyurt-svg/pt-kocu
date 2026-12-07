@@ -175,6 +175,14 @@ nav.tabs button{border:0;background:transparent;min-height:60px;font-size:13px;f
 nav.tabs button.on{color:var(--blue)}
 nav.tabs svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:2}
 .rest{position:fixed;left:12px;right:12px;bottom:72px;z-index:25;background:var(--ink);color:var(--bg);border-radius:14px;padding:10px 14px;display:none;align-items:center;gap:12px;justify-content:space-between;max-width:736px;margin:0 auto}
+.vchip{width:100%;min-height:46px;border:1.5px solid var(--line);border-radius:12px;background:var(--bg);font-weight:700;font-size:17px;padding:0 4px}
+.vchip small{font-weight:500;color:var(--mut);font-size:12px}.vchip.empty{color:var(--blue);font-weight:600;font-size:14px;border-style:dashed;border-color:var(--blue)}
+.pk-cur{display:flex;align-items:center;justify-content:space-between;gap:12px;background:var(--card);border-radius:16px;padding:10px;margin-bottom:12px}
+.pk-cur b{font-family:"Barlow Condensed",Inter,sans-serif;font-size:46px;line-height:1}.pk-cur small{font-size:16px;color:var(--mut);font-family:Inter}
+.pk-st{width:64px;height:56px;border-radius:14px;border:0;background:var(--blue);color:#fff;font-size:30px;font-weight:700}
+.pk-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+.pk-grid button{min-height:50px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);font-weight:700;font-size:17px}
+.pk-grid button.inr{border-color:var(--blue)}.pk-grid button.on{background:var(--blue);color:#fff;border-color:var(--blue)}
 .rest.on{display:flex}.rest b{font-family:"Barlow Condensed",Inter,sans-serif;font-size:30px}
 .rest button{background:transparent;border:1.5px solid currentColor;color:inherit;border-radius:10px;min-height:38px;padding:0 10px;font-weight:600}
 .rest.end{background:var(--ok);color:#fff}
@@ -394,7 +402,27 @@ function sug(e){
 
 /* ---------- plan oluşturma ---------- */
 function rot(day){return SESS.filter(s=>s.day===day).length}
-function mkItem(id,role,extra){const e=X[id];const sg=sug(e);const n=Math.max(1,e.sets-(lf(e)<.8&&e.sets>2?1:0));return Object.assign({k:uid(),ex:id,role,sets:Array.from({length:n},()=>({kg:'',r:'',done:false,pain:false})),hint:sg.kg},extra||{})}
+function mkItem(id,role,extra){const e=X[id];const sg=sug(e);const n=Math.max(1,e.sets-(lf(e)<.8&&e.sets>2?1:0));const L=lastOf(id),ls=L?L.it.sets.filter(x=>x.done):[];
+ const defR=i=>{if(sg.kg!=null&&L&&!L.it.sets.some(x=>x.pain)&&sg.kg>(num(ls[0]&&ls[0].kg)||0))return String(e.lo);const v=num(ls[Math.min(i,ls.length-1)]&&ls[Math.min(i,ls.length-1)].r);return String(v||(e.u==='dk'?e.lo:e.hi))};
+ return Object.assign({k:uid(),ex:id,role,sets:Array.from({length:n},(_,i)=>({kg:sg.kg!=null&&!noKg(e)?String(sg.kg):'',r:defR(i),done:false,pain:false})),hint:sg.kg},extra||{})}
+const KGBASE={Dumbbell:10,Kablo:15,Makine:30,Smith:30,'EZ bar':20,Barbell:20,Plaka:10};
+let PK=null;
+function pickVals(e,f,cur){const out=[];
+ if(f==='kg'){const st=e.inc||2.5;const c=cur!=null?cur:(KGBASE[e.e]||20);let a=Math.max(st,c-st*7);for(let i=0;i<20;i++)out.push(+(a+i*st).toFixed(1));return out}
+ if(e.u==='dk'){for(let v=5;v<=60;v+=5)out.push(v);return out}
+ if(e.u==='sn'){for(let v=10;v<=120;v+=5)out.push(v);return out}
+ for(let v=Math.max(1,e.lo-4);v<=e.hi+6;v++)out.push(v);return out}
+function pickerSheet(){const it=findIt(PK.k),e=X[it.ex],s=it.sets[PK.i],f=PK.f;const cur=PK.v;
+ const unit=f==='kg'?'kg':(e.u==='dk'?'dk':e.u==='sn'?'sn':'tekrar');const vals=pickVals(e,f,cur);
+ openSheet(`Set ${PK.i+1} · ${f==='kg'?'Ağırlık':'Tekrar'}`,`<p class="mut sm" style="margin:0 0 8px">${esc(e.n)}${f==='r'?` · hedef ${e.lo}–${e.hi} ${esc(unit)}`:''}</p>
+ <div class="pk-cur"><button class="pk-st" data-act="pstep" data-d="-1" aria-label="Azalt">−</button><b>${cur!=null?esc(cur):'—'}<small> ${unit}</small></b><button class="pk-st" data-act="pstep" data-d="1" aria-label="Artır">+</button></div>
+ <div class="pk-grid">${vals.map(v=>`<button class="${v===cur?'on':''} ${f==='r'&&v>=e.lo&&v<=e.hi?'inr':''}" data-act="pset" data-v="${v}">${v}</button>`).join('')}</div>
+ ${PK.i<it.sets.length-1?`<label class="tg" style="border:0"><span class="sm">Sonraki setlere de uygula</span><input type="checkbox" id="pkall" ${PK.all?'checked':''}></label>`:''}
+ <button class="btn wide" data-act="pok" style="margin-top:6px">Tamam${f==='r'?' ve seti işaretle ✓':''}</button>`)}
+function pickApply(v,mark){const it=findIt(PK.k);if(!it)return;const all=$('#pkall')?$('#pkall').checked:false;PK.all=all;
+ it.sets[PK.i][PK.f]=String(v);if(all)for(let j=PK.i+1;j<it.sets.length;j++)if(!it.sets[j].done)it.sets[j][PK.f]=String(v);
+ if(mark&&!it.sets[PK.i].done){const e=X[it.ex];it.sets[PK.i].done=true;rest(e.rest)}
+ closeSheet();saveDraft();renderToday()}
 function lastUse(id){for(let n=0;n<SESS.length;n++){if((SESS[n].items||[]).some(i=>i.ex===id))return n}return 1e9}
 function pick(pool,used){
  const cand=pool.filter(id=>!used.has(id));
@@ -518,8 +546,8 @@ function renderTop(){
 function setRows(it,e){
  const unit=e.u==='dk'?'dk':(e.u==='sn'?'sn':'tekrar');
  return `<table class="sets"><tbody>${it.sets.map((s,i)=>`<tr><td>${i+1}</td>
- ${noKg(e)?'':`<td><input inputmode="decimal" type="number" step="0.5" aria-label="Set ${i+1} kg" placeholder="${it.hint!=null?esc(it.hint):'kg'}" value="${esc(s.kg)}" data-f="kg" data-k="${it.k}" data-i="${i}"></td>`}
- <td><input inputmode="numeric" type="number" aria-label="Set ${i+1} ${unit}" placeholder="${e.hi} ${unit}" value="${esc(s.r)}" data-f="r" data-k="${it.k}" data-i="${i}"></td>
+ ${noKg(e)?'':`<td><button class="vchip ${s.kg?'':'empty'}" data-act="pick" data-f="kg" data-k="${it.k}" data-i="${i}" aria-label="Set ${i+1} ağırlık seç">${s.kg?esc(s.kg)+' <small>kg</small>':'kg seç'}</button></td>`}
+ <td><button class="vchip ${s.r?'':'empty'}" data-act="pick" data-f="r" data-k="${it.k}" data-i="${i}" aria-label="Set ${i+1} ${unit} seç">${s.r?esc(s.r)+' <small>'+(unit==='tekrar'?'tkr':unit)+'</small>':unit}</button></td>
  <td style="width:48px"><button class="ck ${s.done?'on':''}" data-act="done" data-k="${it.k}" data-i="${i}" aria-label="Set tamam">✓</button></td>
  <td style="width:48px"><button class="pn ${s.pain?'on':''}" data-act="pain" data-k="${it.k}" data-i="${i}" aria-label="Bu sette ağrı oldu">!</button></td></tr>`).join('')}</tbody></table>`;
 }
@@ -767,10 +795,14 @@ document.addEventListener('click',async ev=>{
  if(k&&['done','pain','setp','setm','swap','info','doswap','ban','pq'].includes(a)&&!findIt(k)){closeSheet();renderToday();return}
  if(a==='close'){closeSheet();return}
  if(a==='done'||a==='pain'){const it=findIt(k),s=it.sets[+t.dataset.i],e=X[it.ex];
-  if(a==='done'){s.done=!s.done;if(s.done){if(s.kg===''&&it.hint!=null)s.kg=String(it.hint);if(s.r==='')s.r=String(e.hi);rest(e.rest)}}
+  if(a==='done'){if(!s.done&&!noKg(e)&&s.kg===''){PK={k,i:+t.dataset.i,f:'kg',v:null,all:true};pickerSheet();return}s.done=!s.done;if(s.done){if(s.r==='')s.r=String(e.hi);rest(e.rest)}}
   else{s.pain=!s.pain;if(s.pain){saveDraft();renderToday();painQuick(it);return}}
   saveDraft();renderToday();return}
- if(a==='setp'){const it=findIt(k);it.sets.push({kg:it.sets.length?it.sets[it.sets.length-1].kg:'',r:'',done:false,pain:false});saveDraft();renderToday();return}
+ if(a==='setp'){const it=findIt(k),l=it.sets[it.sets.length-1];it.sets.push({kg:l?l.kg:'',r:l?l.r:String(X[it.ex].hi),done:false,pain:false});saveDraft();renderToday();return}
+ if(a==='pick'){const it=findIt(k),s=it.sets[+t.dataset.i];PK={k,i:+t.dataset.i,f:t.dataset.f,v:num(s[t.dataset.f]),all:true};if(PK.v==null&&t.dataset.f==='kg'&&it.hint!=null)PK.v=it.hint;pickerSheet();return}
+ if(a==='pstep'){const it=findIt(PK.k),e=X[it.ex];const st=PK.f==='kg'?(e.inc||2.5):(e.u==='dk'||e.u==='sn'?5:1);const b=PK.v!=null?PK.v:(PK.f==='kg'?(KGBASE[e.e]||20):e.hi);PK.all=$('#pkall')?$('#pkall').checked:PK.all;PK.v=Math.max(0,+(b+(+t.dataset.d)*st).toFixed(1));pickerSheet();return}
+ if(a==='pset'){PK.v=+t.dataset.v;pickApply(PK.v,false);return}
+ if(a==='pok'){if(PK.v==null){closeSheet();return}pickApply(PK.v,PK.f==='r');return}
  if(a==='setm'){const it=findIt(k);if(it.sets.length>1)it.sets.pop();saveDraft();renderToday();return}
  if(a==='rm'){const w=ensureW();w.items=w.items.filter(i=>i.k!==k);saveDraft();renderToday();return}
  if(a==='swap'){swapSheet(k);return}
