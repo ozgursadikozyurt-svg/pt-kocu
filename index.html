@@ -317,8 +317,78 @@ E('m_wgs','World’s greatest stretch','mob','lunge','Mat','glute quad','midback
 E('m_hipflex','Yarım diz kalça fleksör esnetme','mob','lunge','Mat','quad glute','','knee',2,30,45,0,'Arka kalçayı sık, öne kay.|Beli çukurlaştırma.','sn');
 E('m_doorway','Kapı pervazında göğüs açma','mob','stretch','Kapı','chest fdelt','','str',2,30,45,0,'Dirsek omuz hizasında.|Ağrı değil, gerilme hisset.','sn');
 E('m_wallslide','Wall slide','mob','yraise','Duvar','trap rdelt','','',2,8,10,0,'Sırt ve kollar duvarda.|Kolları yukarı kaydır.');
+E('c_cable_press','Ayakta kablo göğüs press','chest','press_flat','Kablo','chest','fdelt tri','prs',3,10,12,90,'Bir adım önde dur, karnı sık.|Kolları göğüs hizasında öne birleştir.');
+E('c_inc_cable_press','Eğimli sehpada kablo press','chest','press_incline','Kablo','chest_up fdelt','tri','prs',3,10,12,90,'Sehpa 30°, kablolar altta.|Elleri yukarı-içe it.');
+E('c_inc_cable_fly','Eğimli sehpada kablo fly','chest','fly_low','Kablo','chest_up','fdelt','',3,12,15,60,'Sehpa 30°, kollar hafif bükük.|Üst göğüste sıkıştır.');
+E('c_flat_cable_fly','Düz sehpada kablo fly','chest','fly','Kablo','chest','fdelt','',3,12,15,60,'Kablolar altta, kolları yay çizerek kapat.|Aşağıda omzu zorlayacak kadar açma.');
+E('c_db_fly','Düz sehpa dumbbell fly','chest','fly','Dumbbell','chest','fdelt','str',3,12,15,60,'Dirsekler hafif bükük.|Omuz hizasının altına inme.');
+E('c_neutral_db','Nötr tutuş dumbbell press','chest','press_flat','Dumbbell','chest tri','fdelt','prs',3,8,12,90,'Avuçlar birbirine bakar: omuz için en rahat tutuş.|Dirsekler gövdeye yakın.');
+E('c_hammer_inc','Nötr tutuş eğimli dumbbell press','chest','press_incline','Dumbbell','chest_up fdelt','tri','prs',3,8,12,90,'Sehpa 30°, avuçlar içe bakar.|Sol omuz için güvenli eğimli press.');
+E('c_smith_flat','Smith düz sehpa press','chest','press_flat','Smith','chest','fdelt tri','prs',3,6,10,120,'Bar göğüs ortasına insin.|Kürek kemikleri sehpada sabit.');
+E('c_1arm_cross','Tek kol kablo crossover','chest','fly','Kablo','chest','fdelt','',3,12,15,45,'Elini vücudun ortasını geçecek kadar getir.|Tam kasılma, yavaş dönüş.');
+E('t_pushdown','Düz bar triceps pushdown','tri','pushdown','Kablo','tri','','wr',3,10,12,60,'Dirsekler sabit.|Bilek ağrırsa halat kullan.');
+E('t_cable_lying','Yatarak kablo triceps extension','tri','press_flat','Kablo','tri','','elb',3,10,12,75,'Sehpaya yat, kablo baş tarafında.|Dirsekleri tavana sabitle.');
+E('t_tate','Tate press','tri','press_flat','Dumbbell','tri','','elb',3,10,12,75,'Dumbbell’ları göğse doğru dirsekten indir.|Hafif ağırlıkla başla.');
+E('t_bentover_1arm','Sehpaya dayalı tek kol dumbbell triceps extension','tri','pushdown','Dumbbell','tri','','lum',3,12,15,60,'Bir el ve diz sehpada, sırt düz.|Önkolu geriye aç.');
+E('t_incline_cable','Eğimli sehpada kablo triceps extension','tri','press_flat','Kablo','tri','','elb',3,10,12,60,'Sehpa hafif eğimli, kablo arkada.|Üst kol sabit.');
+E('t_close_db','Dar tutuş dumbbell press','tri','press_flat','Dumbbell','tri chest','fdelt','prs',3,8,12,90,'Dumbbell’lar birbirine değer.|Dirsekler gövdeye yakın.');
+E('t_mach_ext','Triceps extension makinesi','tri','pushdown','Makine','tri','','elb',3,10,12,60,'Kollar pede yaslı.|Kontrollü aç, yavaş dön.');
+E('b_close_pd','Dar tutuş ön lat pulldown','back','pulldown','Kablo','lats','bi midback','',3,8,12,90,'Barı göğse çek.|Gövde hafif geride sabit.');
+E('b_under_pd','Ters tutuş lat pulldown','back','pulldown','Kablo','lats','bi','',3,8,12,90,'Avuçlar sana bakar.|Dirsekleri kalçaya indir.');
+E('b_fullrom_pd','Tam açıklıkta lat pulldown','back','pulldown','Kablo','lats','bi','',3,10,12,90,'Yukarıda kanadı tam uzat (ağrısız).|Aşağıda 1 sn sık.');
+E('b_rope_straight','Halatla straight-arm pulldown','back','pullover','Kablo','lats','tri abs','',3,12,15,60,'Halatı kalçaya kadar indir.|Kollar neredeyse düz.');
+E('b_kneel_high','Diz üstü high pulley row','back','row','Kablo','lats midback','rdelt bi','',3,10,12,75,'Dizler yerde, gövde dik.|Dirsekleri geriye-aşağı çek.');
+E('b_kneel_1arm','Diz üstü tek kol high pulley row','back','row','Kablo','lats','bi','',3,10,12,60,'Tek dizde, gövde sabit.|Dirseği yan kalçaya çek.');
+E('b_elev_cable','Yüksekten oturarak kablo row','back','row','Kablo','midback lats','bi','lum',3,10,12,90,'Sırt dik, öne uzanma.|Göğüs yukarıda.');
+E('b_shotgun','Shotgun row (tek kol kablo)','back','row','Kablo','lats','bi','lum',3,10,12,60,'Avuç dönerek çek.|Gövdeyi döndürme.');
+E('b_inverted','Inverted row (Smith barında)','back','row','Vücut ağırlığı','midback lats','bi rdelt','',3,8,12,75,'Vücut düz bir tahta gibi.|Göğsü bara getir.');
+E('b_bentarm_pullover','Bükük kol dumbbell pullover','back','pullover','Dumbbell','lats','chest','str',2,10,12,75,'Sehpaya yat, dirsekler hafif bükük.|Omzu zorlayacak kadar geriye gitme.');
+E('s_cable_press','Oturarak kablo omuz press','shoulder','press_ovh','Kablo','fdelt sdelt','tri','ovhp',3,8,12,90,'Sırt destekli otur.|Kollar hafif önde yukarı it.');
+E('s_mach_mil','Makine omuz press','shoulder','press_ovh','Makine','fdelt sdelt','tri','ovhp',3,8,12,120,'Pede yaslan, beli çukurlaştırma.|Ağrısız açıklıkta çalış.');
+E('s_arnold','Oturarak Arnold press','shoulder','press_ovh','Dumbbell','fdelt sdelt','tri','ovhp dbp str',3,8,12,90,'Avuçlar sana bakarken başla, çevirerek it.|Sol omuz hassassa yapma.');
+E('s_one_side','Tutunarak tek kol yana açış','shoulder','lateral','Dumbbell','sdelt','','lat',3,12,15,45,'Bir elle direğe tutun, hafif dışa yaslan.|Omuz hizasında dur.');
+E('s_side_front','Yana + öne açış kombinasyonu','shoulder','lateral','Dumbbell','sdelt fdelt','','lat',3,10,12,60,'Önce yana, sonra öne kaldır.|Hafif ağırlık.');
+E('s_lowdelt','Ayakta alçak makaradan yana açış','shoulder','lateral','Kablo','sdelt','','lat',3,12,15,60,'Kablo karşı taraftan.|Kolu yana omuz hizasına kaldır.');
+E('s_lying_1arm','Yan yatarak tek kol yana açış','shoulder','lateral','Dumbbell','sdelt','','lat',3,12,15,45,'Eğik sehpaya yan yat.|Uzun açıklıkta yan omuz.');
+E('s_incline_1arm','Eğik sehpada tek kol yana açış','shoulder','lateral','Dumbbell','sdelt','','lat',3,12,15,45,'Göğüs sehpada, kol yana.|Yavaş tempo.');
+E('s_scaption','Dumbbell scaption','shoulder','front','Dumbbell','sdelt fdelt','trap','',3,12,15,60,'Kolları 30° önde, Y yönünde kaldır.|Omuz dostu kaldırış.');
+E('s_frontdb','Dumbbell öne kaldırış','shoulder','front','Dumbbell','fdelt','chest_up','',2,10,12,60,'Göz hizasına kadar.|Gövdeyi sallama.');
+E('s_plate_front','Plakayla öne kaldırış','shoulder','front','Plaka','fdelt','chest_up','',2,10,12,60,'Plakayı iki elle tut.|Göz hizasında dur.');
+E('r_lying_rear','Yüzüstü yatarak arka omuz açış','rear','rearfly','Dumbbell','rdelt','midback','',3,12,15,60,'Sehpaya yüzüstü yat; bel yükü yok.|Kolları yana aç.');
+E('r_reverse_fly_db','Oturarak eğik dumbbell arka omuz açış','rear','rearfly','Dumbbell','rdelt','midback','lum',3,12,15,60,'Göğüs dizlere yakın.|Kolları yana aç.');
+E('r_rope_row','Halatla arka omuz row','rear','facepull','Kablo','rdelt midback','trap','',3,12,15,60,'Halatı boyun hizasına çek.|Dirsekler dışarıda.');
+E('r_band_pull','Band pull-apart','rear','rearfly','Lastik','rdelt midback','trap','',3,15,20,45,'Lastiği göğüs hizasında iki yana aç.|Duruş hareketi.');
+E('r_ext_rot','Kabloyla dış rotasyon','rear','facepull','Kablo','rdelt','','',2,12,15,45,'Dirsek gövdede, 90° bükük.|Önkolu dışa çevir; omuz sağlığı.');
+E('tr_smith_back','Smith arkadan shrug','trap','shrug','Smith','trap','','nck lum',3,10,15,60,'Bar arkada, omuzları yukarı kaldır.|Tepede 1 sn sık.');
+E('bi_ez','EZ bar curl','bi','curl','EZ bar','bi','fore','',3,8,12,75,'Dirsekler sabit.|Savurmadan kaldır.');
+E('bi_db','Dumbbell biceps curl','bi','curl','Dumbbell','bi','fore','',3,8,12,60,'İki kol birlikte.|İnişi yavaş yap.');
+E('bi_cable_preach','Kablo preacher curl','bi','curl','Kablo','bi','','elb',3,10,12,60,'Kol preacher pedinde.|Altta dirseği kilitleme.');
+E('bi_spider','Spider curl','bi','curl','EZ bar','bi','','',3,10,12,60,'Eğik sehpaya yüzüstü yaslan.|Kollar dikey sarkar.');
+E('bi_mach','Biceps curl makinesi','bi','curl','Makine','bi','','',3,10,12,60,'Dirsekler pede hizalı.|Tepede sık.');
+E('bi_high_cable','Yatarak kablo curl','bi','curl','Kablo','bi','','',3,12,15,45,'Kollar yanda omuz hizasında.|Elleri başa doğru bük.');
+E('bi_seated','Oturarak dumbbell curl','bi','curl','Dumbbell','bi','fore','',3,8,12,60,'Sehpada dik otur.|Gövdeyi sallama.');
+E('bi_db_preach','Tek kol dumbbell preacher curl','bi','curl','Dumbbell','bi','','elb',3,10,12,60,'Kol pedde sabit.|Kontrollü in.');
+E('bi_inc_ham','Eğimli sehpada hammer curl','bi','curl','Dumbbell','bi fore','','str',3,10,12,60,'Sehpa 45°, avuçlar içe.|Brachialis ve önkol.');
+E('bi_cross_ham','Çapraz hammer curl','bi','curl','Dumbbell','bi fore','','',3,10,12,60,'Dumbbell’ı karşı göğse doğru kaldır.|Kol kalınlığı.');
+E('bi_zottman','Zottman curl','bi','curl','Dumbbell','bi fore','','',3,10,12,60,'Avuç yukarı kaldır, tepede çevir, avuç aşağı in.|Hem biceps hem önkol.');
+E('f_db_rev','Dumbbell ters curl','fore','curl','Dumbbell','fore','bi','',3,12,15,60,'Avuçlar aşağı.|Bilek düz.');
+E('f_cable_wrist','Kablo wrist curl','fore','wrist','Kablo','fore','','wrist',3,15,20,45,'Önkol dizde, bilekten bük.|Sürekli gerilim.');
+E('f_seated_up','Oturarak dumbbell wrist curl','fore','wrist','Dumbbell','fore','','wrist',3,15,20,45,'Önkollar uyluklarda.|Avuç yukarı.');
+E('f_seated_down','Oturarak dumbbell ters wrist curl','fore','wrist','Dumbbell','fore','','wrist',2,15,20,45,'Avuç aşağı.|Hafif ağırlık.');
+E('f_pron','Dumbbell pronasyon','fore','wrist','Dumbbell','fore','','wrist',2,12,15,45,'Önkol sehpada, dumbbell’ı içe çevir.|Yavaş.','tekrar/taraf');
+E('f_supin','Dumbbell supinasyon','fore','wrist','Dumbbell','fore','','wrist',2,12,15,45,'Önkol sehpada, dumbbell’ı dışa çevir.|Yavaş.','tekrar/taraf');
+E('f_roller','Wrist roller (bilek silindiri)','fore','wrist','Ekipman','fore','fdelt','wrist grp',2,2,4,60,'Kollar önde; ağırlığı sararak yukarı al.|Yavaşça geri aç.','tekrar');
+E('f_plate_squeeze','Plaka sıkma','fore','hold','Plaka','fore','','grp',3,20,40,45,'Plakayı parmak uçlarıyla sık.|Oturarak yapabilirsin.','sn');
+E('co_stomach','Stomach vacuum (karın içe çekme)','core','plank','Mat','abs','','',3,15,30,30,'Nefesi ver, göbeği içe çek.|Bel çevresini inceltmeye yardım eder.','sn');
+E('co_legraise','Düz sehpada bacak kaldırma','core','deadbug','Mat','abs','','lum',3,10,12,45,'Bel sehpaya yapışık kalsın.|Bel kalkıyorsa dizleri bük.');
+E('co_woodchop','Kablo odun kesme (kontrollü)','core','pushdown','Kablo','obl abs','','lum',2,10,12,45,'Kalçadan dön, belden değil.|Hafif ağırlık.','tekrar/taraf');
+E('m_upperback','Üst sırt esnetme','mob','stretch','Mat','midback','','',2,20,30,0,'Kolları önde birleştir, sırtı yuvarlat.|Nefes al.','sn');
+E('m_forearm_str','Diz üstü önkol esnetme','mob','stretch','Mat','fore','','',2,20,30,0,'Avuçlar yerde, parmaklar sana dönük.|Hafifçe geriye yaslan.','sn');
+E('m_chest_dyn','Dinamik göğüs açma','mob','stretch','Mat','chest','','',2,10,12,0,'Kolları açıp kapat.|Omuzları zorlamadan.');
+E('m_shoulder_circ','Omuz çevirme','mob','stretch','Mat','trap fdelt','','',2,10,15,0,'Omuzları geriye doğru çevir.|Boynu gevşek tut.');
+E('m_triceps_str','Triceps esnetme','mob','stretch','Mat','tri','','ovh',2,20,30,0,'Dirsek başın arkasında, nazikçe it.','sn');
 const X=Object.fromEntries(EX.map(e=>[e.id,e]));
-const GIF=new Set(["b_1arm_cable", "b_1arm_db", "b_assist", "b_bbrow", "b_csdb", "b_csrow", "b_highrow", "b_pd_1arm", "b_pd_neutral", "b_pd_wide", "b_pullover", "b_seated", "b_straight", "b_tbar_cs", "bi_alt", "bi_bayes", "bi_cable", "bi_conc", "bi_hammer", "bi_incl", "bi_preacher", "bi_rope_ham", "c_cable_fly", "c_cable_l2h", "c_conv", "c_db_flat", "c_db_inc", "c_inc_db_fly", "c_mach_flat", "c_mach_inc", "c_pecdeck", "c_pushup", "c_smith_inc", "c_svend", "ca_bike", "ca_ellip", "ca_incline", "ca_jog", "ca_rowm", "co_deadbug", "co_pallof", "co_plank", "co_sideplank", "f_cable_rev", "f_hold", "f_revcurl", "f_wristcurl", "f_wristext", "m_catcow", "r_cable_rev", "r_cs_rear", "r_facepull", "r_revpec", "s_db_press", "s_front", "s_lat_cable", "s_lat_db", "s_lat_seated", "s_mach_press", "t_close", "t_dipmach", "t_kick", "t_ovh", "t_revgrip", "t_rope", "t_skull", "t_vbar", "tr_cable_shrug", "tr_cs_shrug", "tr_db_shrug", "tr_mach_shrug"]);
+const GIF=new Set(["b_1arm_cable", "b_1arm_db", "b_assist", "b_bbrow", "b_bentarm_pullover", "b_close_pd", "b_csdb", "b_csrow", "b_elev_cable", "b_fullrom_pd", "b_highrow", "b_inverted", "b_kneel_1arm", "b_kneel_high", "b_pd_1arm", "b_pd_neutral", "b_pd_wide", "b_pullover", "b_rope_straight", "b_seated", "b_shotgun", "b_straight", "b_tbar_cs", "b_under_pd", "bi_alt", "bi_bayes", "bi_cable", "bi_cable_preach", "bi_conc", "bi_cross_ham", "bi_db", "bi_db_preach", "bi_ez", "bi_hammer", "bi_high_cable", "bi_inc_ham", "bi_incl", "bi_mach", "bi_preacher", "bi_rope_ham", "bi_seated", "bi_spider", "bi_zottman", "c_1arm_cross", "c_cable_fly", "c_cable_l2h", "c_cable_press", "c_conv", "c_db_flat", "c_db_fly", "c_db_inc", "c_flat_cable_fly", "c_hammer_inc", "c_inc_cable_fly", "c_inc_db_fly", "c_mach_flat", "c_mach_inc", "c_neutral_db", "c_pecdeck", "c_pushup", "c_smith_flat", "c_smith_inc", "c_svend", "ca_bike", "ca_ellip", "ca_incline", "ca_jog", "ca_rowm", "co_deadbug", "co_legraise", "co_pallof", "co_plank", "co_sideplank", "co_stomach", "co_woodchop", "f_cable_rev", "f_cable_wrist", "f_db_rev", "f_hold", "f_plate_squeeze", "f_pron", "f_revcurl", "f_roller", "f_seated_down", "f_seated_up", "f_supin", "f_wristcurl", "f_wristext", "m_catcow", "m_chest_dyn", "m_forearm_str", "m_shoulder_circ", "m_triceps_str", "m_upperback", "r_band_pull", "r_cable_rev", "r_cs_rear", "r_ext_rot", "r_facepull", "r_lying_rear", "r_reverse_fly_db", "r_revpec", "r_rope_row", "s_arnold", "s_cable_press", "s_db_press", "s_front", "s_frontdb", "s_incline_1arm", "s_lat_cable", "s_lat_db", "s_lat_seated", "s_lowdelt", "s_lying_1arm", "s_mach_mil", "s_mach_press", "s_one_side", "s_plate_front", "s_scaption", "s_side_front", "t_bentover_1arm", "t_cable_lying", "t_close", "t_close_db", "t_dipmach", "t_incline_cable", "t_kick", "t_mach_ext", "t_ovh", "t_pushdown", "t_revgrip", "t_rope", "t_skull", "t_tate", "t_vbar", "tr_cable_shrug", "tr_cs_shrug", "tr_db_shrug", "tr_mach_shrug", "tr_smith_back"]);
 const media=(e,cls)=>GIF.has(e.id)?`<img class="${cls||''}" loading="lazy" src="g/${e.id}.gif" alt="${esc(e.n)} hareket gösterimi">`:fig(e.p);
 
 const GL={chest:'Göğüs',tri:'Arka kol',back:'Sırt',bi:'Biceps',fore:'Önkol',shoulder:'Omuz',rear:'Arka omuz',trap:'Trapez',core:'Core',cardio:'Kardiyo',mob:'Mobilite'};
@@ -327,28 +397,28 @@ const FL={ax:'omurgaya dikey yük',flx:'desteksiz öne eğilme',lum:'bel stabili
 
 /* ---------- gün şablonları: 4 ana + 3 ikinci ---------- */
 const TPL={
- A:{n:'Göğüs + Arka kol',m:'Göğüs',s:'Arka kol',main:[['c_smith_inc','c_mach_inc','c_db_inc','s_landmine'],['c_conv','c_mach_flat','c_db_flat','c_pushup'],['c_cable_l2h','c_inc_db_fly','c_svend'],['c_pecdeck','c_cable_fly','c_svend']],sec:[['t_rope','t_vbar','t_revgrip'],['t_xbody','t_kick','t_revgrip'],['t_dipmach','t_close','t_revgrip','t_kick']],
+ A:{n:'Göğüs + Arka kol',m:'Göğüs',s:'Arka kol',main:[['c_smith_inc','c_mach_inc','c_hammer_inc','c_inc_cable_press','c_db_inc','s_landmine'],['c_conv','c_mach_flat','c_neutral_db','c_cable_press','c_smith_flat','c_db_flat','c_pushup'],['c_cable_l2h','c_inc_cable_fly','c_inc_db_fly','c_svend'],['c_pecdeck','c_cable_fly','c_flat_cable_fly','c_1arm_cross','c_db_fly']],sec:[['t_rope','t_vbar','t_pushdown','t_revgrip'],['t_xbody','t_kick','t_cable_lying','t_tate','t_incline_cable','t_bentover_1arm'],['t_dipmach','t_close','t_close_db','t_mach_ext']],
   warm:['4 dk hafif bisiklet','Lastikle omuz dış rotasyonu 2×15','Band pull-apart 2×15 (duruş)','İlk press hareketinde 2 hafif hazırlık seti'],
   cool:['Kapı pervazında göğüs açma 2×30 sn (ağrısız)','Triceps esnetme 30 sn/kol','Duvara yaslı duruş: omuzlar geride 60 sn']},
- B:{n:'Sırt + Biceps + Önkol',m:'Sırt',s:'Biceps + Önkol',main:[['b_csrow','b_tbar_cs','b_csdb'],['b_pd_neutral','b_pd_wide','b_assist'],['b_pd_1arm','b_highrow','b_1arm_cable','b_seated'],['b_straight','b_pullover']],sec:[['bi_incl','bi_cable','bi_alt','bi_preacher','bi_bayes'],['bi_hammer','bi_rope_ham'],['f_revcurl','f_cable_rev','f_wristext','f_wristcurl']],
+ B:{n:'Sırt + Biceps + Önkol',m:'Sırt',s:'Biceps + Önkol',main:[['b_csrow','b_tbar_cs','b_csdb','b_highrow'],['b_pd_neutral','b_pd_wide','b_close_pd','b_under_pd','b_fullrom_pd','b_assist'],['b_pd_1arm','b_kneel_high','b_kneel_1arm','b_inverted','b_1arm_cable','b_seated','b_elev_cable','b_shotgun'],['b_straight','b_rope_straight','b_pullover','b_bentarm_pullover']],sec:[['bi_incl','bi_cable','bi_ez','bi_alt','bi_preacher','bi_spider','bi_bayes','bi_db','bi_cable_preach','bi_mach','bi_seated','bi_high_cable','bi_db_preach','bi_conc'],['bi_hammer','bi_rope_ham','bi_zottman','bi_inc_ham','bi_cross_ham'],['f_revcurl','f_cable_rev','f_db_rev','f_wristext','f_wristcurl','f_cable_wrist','f_seated_up','f_seated_down']],
   warm:['4 dk hafif bisiklet','Band pull-apart 2×15','Hafif lat pulldown 1×15','İlk row hareketinde 2 hazırlık seti'],
   cool:['Lat esnetme (direğe tutun, kalçayı geri it) 30 sn/taraf','Bilek fleksör-ekstansör esnetme 30 sn','Kedi–inek 8 tekrar']},
- C:{n:'Omuz + Trapez',m:'Omuz',s:'Trapez + Önkol',main:[['s_mach_press','s_db_press','s_landmine'],['s_lat_seated','s_lat_db','s_lat_mach'],['s_lat_cable','s_lean_lat','s_lat_mach'],['r_revpec','r_cable_rev','r_cs_rear']],sec:[['tr_cs_shrug','tr_cable_shrug','tr_mach_shrug','tr_db_shrug'],['r_facepull','tr_yraise','tr_proneY'],['f_wristcurl','f_hold','f_radial','f_dbhold']],
+ C:{n:'Omuz + Trapez',m:'Omuz',s:'Trapez + Önkol',main:[['s_mach_press','s_cable_press','s_db_press','s_mach_mil','s_landmine','s_arnold'],['s_lat_seated','s_lat_db','s_lat_mach','s_one_side','s_side_front'],['s_lat_cable','s_lean_lat','s_lowdelt','s_lying_1arm','s_incline_1arm','s_scaption'],['r_revpec','r_cable_rev','r_lying_rear','r_cs_rear','r_reverse_fly_db','r_rope_row']],sec:[['tr_cs_shrug','tr_cable_shrug','tr_mach_shrug','tr_db_shrug','tr_smith_back'],['r_facepull','tr_yraise','r_band_pull','tr_proneY','r_ext_rot'],['f_wristcurl','f_hold','f_pron','f_radial','f_supin','f_dbhold','f_roller','f_plate_squeeze','f_seated_up']],
   warm:['4 dk bisiklet','Lastikle dış rotasyon 2×15','Wall slide 2×10','Hafif yana açış 1×20'],
   cool:['Boyun yan esnetme 20 sn/taraf (nazik)','Thread the needle 6/taraf','Arka omuz esnetme 30 sn/kol']},
- K:{n:'Kondisyon + Esneklik',m:'Kardiyo',s:'Core',cardio:[['ca_incline','ca_bike','ca_ellip','ca_jog','ca_swim','ca_rowm']],mob:[['m_catcow','m_mckenzie'],['m_thread','m_thoracic'],['m_wgs','m_hipflex'],['m_wallslide','m_doorway']],core:[['co_birddog','co_deadbug'],['co_sideplank','co_plank'],['co_mcgill','co_pallof','co_deadbug']],
+ K:{n:'Kondisyon + Esneklik',m:'Kardiyo',s:'Core',cardio:[['ca_incline','ca_bike','ca_ellip','ca_jog','ca_swim','ca_rowm']],mob:[['m_catcow','m_mckenzie'],['m_thread','m_thoracic','m_upperback'],['m_wgs','m_hipflex','m_forearm_str'],['m_wallslide','m_doorway','m_chest_dyn','m_shoulder_circ']],core:[['co_birddog','co_deadbug','co_stomach'],['co_sideplank','co_plank'],['co_mcgill','co_pallof','co_deadbug','co_legraise','co_woodchop']],
   warm:['5 dk yürüyüş, nabzı yavaş yükselt'],cool:['Derin nefesle 2 dk yürüyüş','Su + bir tutam tuz ve limon (çok terlediysen)']}
 };
 const NEXT={A:'B',B:'C',C:'A'};
 const FOCUS={
  omuz:{n:'Büyük ve belirgin omuz',d:'Göğüs gününe +3 set yan omuz, Sırt gününe +3 set arka omuz, Omuz gününe +2 set uzun açıklıkta yana açış.',tg:{shoulder:6,rear:4},
-  add:{A:[['s_lat_cable','s_lean_lat','s_lat_mach','s_lat_seated',3]],B:[['r_revpec','r_cable_rev','r_cs_rear',3]],C:[['s_lean_lat','s_lat_cable','s_lat_mach',2]]},
+  add:{A:[['s_lat_cable','s_lean_lat','s_lowdelt','s_lat_mach','s_one_side','s_lat_seated',3]],B:[['r_revpec','r_cable_rev','r_lying_rear','r_rope_row','r_cs_rear',3]],C:[['s_lying_1arm','s_lean_lat','s_incline_1arm','s_lat_cable','s_lat_mach',2]]},
   tips:['Omzu geniş gösteren yan omuzdur: haftalık 14–20 set yana açış hedefle, press tek başına yetmez.','Yana açışta son seti drop set yap: ağırlığı %25 düşür, tükenişe yakın devam et.','Kabloyla yana açış en altta da gerilim tutar; dumbbell ile dönüşümlü kullan.','Arka omuz omzu yandan dolgun gösterir: haftada 2 gün çalış.','Yağ oranı düştükçe omuz–bel farkı belirginleşir; bel ölçünü de takip et.']},
  kol:{n:'Kol: biceps + triceps',d:'Göğüs gününe +2 set biceps, Sırt gününe +2 set triceps, Omuz gününe biceps + triceps süperseti (2+2).',tg:{bi:4,tri:4},
-  add:{A:[['bi_cable','bi_alt','bi_conc',2]],B:[['t_rope','t_xbody','t_kick',2]],C:[['bi_hammer','bi_bayes','bi_incl',2],['t_vbar','t_revgrip','t_kick',2]]},
+  add:{A:[['bi_cable','bi_alt','bi_conc','bi_spider','bi_mach','bi_seated',2]],B:[['t_rope','t_xbody','t_kick','t_cable_lying','t_mach_ext',2]],C:[['bi_hammer','bi_bayes','bi_incl','bi_zottman','bi_ez',2],['t_vbar','t_revgrip','t_kick','t_pushdown','t_tate',2]]},
   tips:['Kolun 2/3’ü triceps: kalın kol için triceps setlerini biceps kadar ciddiye al.','Omuz günündeki biceps–triceps ikilisini dinlenmeden arka arkaya yap (süperset).','Tekrarlarda inişi 2–3 sn tut; dirseği sabitle, gövdeyi sallama.','Her kol hareketinde haftalık küçük artış: önce tekrar, sonra kilo.']},
  onkol:{n:'Önkol ve kavrama',d:'Her ağırlık gününe 2 set önkol: bilek curl, ters curl, pinch tutuşu dönüşümlü.',tg:{fore:6},
-  add:{A:[['f_wristcurl','f_hold','f_radial',2]],B:[['f_wristext','f_hold','f_wristcurl',2]],C:[['f_revcurl','f_cable_rev','f_wristext',2]]},
+  add:{A:[['f_wristcurl','f_hold','f_radial','f_cable_wrist','f_pron',2]],B:[['f_wristext','f_plate_squeeze','f_seated_down','f_supin','f_roller',2]],C:[['f_revcurl','f_cable_rev','f_db_rev','f_seated_up','f_dbhold',2]]},
   tips:['Önkol hızlı toparlanır: haftada 3 kez kısa ve yoğun çalışmak en iyi sonucu verir.','Çekiş hareketlerinde kayış kullanma; kavrama gücü kendiliğinden gelişir.','Hammer ve ters curl önkolun dış kısmını kalınlaştırır.','Bilek curl’de 15–20 tekrar, tam hareket açıklığı.']}
 };
 const TARGET={chest:12,tri:9,back:12,bi:6,fore:5,shoulder:10,rear:6,trap:4,core:9};
@@ -708,14 +778,18 @@ async function gcall(model,prompt){const r=await fetch(GURL+encodeURIComponent(m
  let j=null;try{j=await r.json()}catch(e){}
  if(!r.ok){const m=(j&&j.error&&j.error.message)||('HTTP '+r.status);const e=new Error(m);e.status=r.status;throw e}
  const c=j&&j.candidates&&j.candidates[0];return ((c&&c.content&&c.content.parts)||[]).map(x=>x.text||'').join('').trim()}
+const PROXY='https://nhizjkeefbxafvncszow.supabase.co/functions/v1/pt-coach';
+async function pcall(prompt){const r=await fetch(PROXY,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({prompt})});let j=null;try{j=await r.json()}catch(e){}
+ if(!r.ok||!j||j.error){const e=new Error((j&&(j.message||j.error))||('HTTP '+r.status));e.status=r.status;e.proxy=j&&j.error;throw e}return j.text||''}
 async function askGemini(task,box){
- if(!gkey()){box.textContent='Önce aşağıya ücretsiz Gemini anahtarını yapıştırıp kaydet.';$('#gk')&&$('#gk').focus();return}
  box.textContent='Gemini düşünüyor…';document.querySelectorAll('[data-ask]').forEach(b=>b.disabled=true);
  const prompt=gemPrompt(task);let txt='';
- try{try{txt=await gcall(gmodel(),prompt)}catch(e){if(e.status===404||e.status===429){txt=await gcall(gmodel()==='gemini-2.5-flash'?'gemini-2.5-flash-lite':'gemini-2.5-flash',prompt)}else throw e}
+ try{
+  if(gkey()){try{txt=await gcall(gmodel(),prompt)}catch(e){if(e.status===404||e.status===429){txt=await gcall(gmodel()==='gemini-2.5-flash'?'gemini-2.5-flash-lite':'gemini-2.5-flash',prompt)}else throw e}}
+  else{try{txt=await pcall(prompt)}catch(e){if(e.status===429)throw e;const x=new Error('Hazır koç şu an kapalı. Kendi ücretsiz anahtarınla kullanmak için aşağıdaki “Gemini ayarı”nı aç.');x.status=0;x.msg=1;throw x}}
   const hasJ=/```(?:json)?\s*\{[\s\S]*?```/.test(txt);const clean=txt.replace(/```(?:json)?\s*[\s\S]*?```/g,'').trim();
   box.textContent=(clean||'Tamam.')+(hasJ?'\n\n'+applyCoachJSON(txt):'');renderGoals()}
- catch(e){box.textContent=e.status===400||e.status===403?'Anahtar geçersiz görünüyor. aistudio.google.com/apikey adresinden yeni anahtar alıp tekrar kaydet.':e.status===429?'Ücretsiz kota şu an dolu. Birkaç dakika sonra veya yarın tekrar dene.':'Gemini’ye ulaşılamadı: '+e.message}
+ catch(e){box.textContent=e.status===400||e.status===403?'Anahtar geçersiz görünüyor. aistudio.google.com/apikey adresinden yeni anahtar alıp tekrar kaydet.':e.status===429?'Ücretsiz kota şu an dolu. Birkaç dakika sonra veya yarın tekrar dene.':e.msg?e.message:'Gemini’ye ulaşılamadı: '+e.message}
  document.querySelectorAll('[data-ask]').forEach(b=>b.disabled=false)}
 function renderGoals(){
  const g=$('#goals');if(!g)return;
@@ -730,7 +804,7 @@ function renderCoach(){
  b.innerHTML=`<label for="cq" class="sm mut">İsteğin veya sorun</label><textarea id="cq" placeholder="Örn. daha büyük ve belirgin omuz istiyorum"></textarea>
  <div class="qa"><button class="btn" data-ask="free">Gemini koça sor ve programı şekillendir</button><div class="row"><button class="chip b" data-ask="today">Bugünkü planı yorumla</button><button class="chip b" data-ask="week">Haftalık rapor</button></div></div>
  <div class="ans" id="ans" aria-live="polite">Koçun yanıtı burada görünür. Hedef yazarsan odak programı, ek hareket ve tüyoları kendisi ekler.</div>
- <details class="card" id="gset" style="margin-top:16px" ${gkey()?'':'open'}><summary>Gemini ayarı ${gkey()?'· anahtar kayıtlı ✓':'· anahtar gerekli'}</summary>
+ <details class="card" id="gset" style="margin-top:16px"><summary>Gemini ayarı ${gkey()?'· kendi anahtarın kullanılıyor':'· hazır koç kullanılıyor (isteğe bağlı)'}</summary><p class="sm mut" style="margin:8px 0 0">Koç anahtarsız çalışır. Kendi ücretsiz anahtarını girersen kota yalnızca sana ait olur.</p>
  <ol class="sm" style="padding-left:18px;margin:8px 0">
  <li><a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">aistudio.google.com/apikey</a> adresinde Google hesabınla giriş yap.</li><li>“Create API key” ile ücretsiz anahtar oluştur ve kopyala.</li><li>Aşağıya yapıştır, “Kaydet”e bas.</li></ol>
  <label for="gk" class="sm mut">Gemini API anahtarı</label><input id="gk" type="password" autocomplete="off" style="width:100%" placeholder="AIza…" value="">
